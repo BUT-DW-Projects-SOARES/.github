@@ -8,14 +8,14 @@ Both applications use Symfony, Twig and MariaDB. Our team develops them on [GitL
 
 | Application | What it does | Source |
 | --- | --- | --- |
-| UniShare | Teachers can compare timetables, offer a ride and book a seat for the trip to Haguenau. | [GitLab](https://git.unistra.fr/BUT-DW-Projects-SOARES/sae-501-groupe-1/Plateforme-de-covoiturage-des-enseignants-main) · [GitHub mirror](https://github.com/BUT-DW-Projects-SOARES/SAE-501-UniShare-Main) |
-| Collaborative project management | Teams can invite members, plan sprints and track tasks on a Kanban board. | [GitLab](https://git.unistra.fr/BUT-DW-Projects-SOARES/sae-501-groupe-1/application-de-gestion-de-projets-collaboratifs-main) · [GitHub mirror](https://github.com/BUT-DW-Projects-SOARES/SAE-501-Gestion-Projets-Main) |
+| UniShare | Teachers can compare timetables, offer a ride and book a seat for the trip to Haguenau. | [GitLab](https://git.unistra.fr/BUT-DW-Projects-SOARES/sae-501-groupe-1/Plateforme-de-covoiturage-des-enseignants-main) · [Team mirror](https://github.com/BUT-DW-Projects-SOARES/SAE-501-UniShare-Main) · [My working copy](https://github.com/BUT-DW-Projects-SOARES/SAE-501-UniShare-Daniels) |
+| Collaborative project management | Teams can invite members, plan sprints and track tasks on a Kanban board. | [GitLab](https://git.unistra.fr/BUT-DW-Projects-SOARES/sae-501-groupe-1/application-de-gestion-de-projets-collaboratifs-main) · [Team mirror](https://github.com/BUT-DW-Projects-SOARES/SAE-501-Gestion-Projets-Main) · [My working copy](https://github.com/BUT-DW-Projects-SOARES/SAE-501-Gestion-Projets-Daniels) |
 
 GitLab pushes updates to these GitHub mirrors automatically. Please contribute on GitLab.
 
 ## Web applications and games
 
-- [BorneToStras](https://github.com/BUT-DW-Projects-SOARES/SAE-401-BorneToStras-Main) helps drivers plan routes around electric vehicle charging stations in Strasbourg. [Original repository](https://git.unistra.fr/BUT-DW-Projects-SOARES/sae-401-groupe-5/bornetostras-main)
+- [BorneToStras](https://github.com/BUT-DW-Projects-SOARES/SAE-401-BorneToStras-Main) helps drivers plan routes around electric vehicle charging stations in Strasbourg. [Original repository](https://git.unistra.fr/BUT-DW-Projects-SOARES/sae-401-groupe-5/bornetostras-main) · [My working copy](https://github.com/BUT-DW-Projects-SOARES/SAE-401-BorneToStras-Daniels)
 - [OmniMusique](https://github.com/BUT-DW-Projects-SOARES/SAE-301) brings music lessons, sheet music and second-hand instruments together in a PHP application.
 - [Slither Arena](https://github.com/BUT-DW-Projects-SOARES/Game4-Slither-Arena) is a browser game built with JavaScript and Canvas.
 
